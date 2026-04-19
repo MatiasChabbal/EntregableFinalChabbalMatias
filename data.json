@@ -1,0 +1,14 @@
+{
+"usuarios": [
+{
+"username": "matias",
+"password": "1234",
+"saldo": 100000
+},
+{
+"username": "juan",
+"password": "abcd",
+"saldo": 50000
+}
+]
+}

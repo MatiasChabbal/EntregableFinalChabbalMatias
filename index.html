@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Home Banking</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <h1>Banco LaEstafaDelMati</h1>
+
+  <!-- LOGIN -->
+
+  <div id="login">
+    <h2>Login</h2>
+    <input type="text" id="username" placeholder="Usuario">
+    <input type="password" id="password" placeholder="Contraseña">
+    <button id="btnLogin">Ingresar</button>
+  </div>
+
+  <!-- PANEL -->
+
+  <div id="panel" style="display:none;">
+    <h2>Bienvenido <span id="userActivo"></span></h2>
+    <p>Saldo: $<span id="saldo"></span></p>
+    <button id="btnLogout">Cerrar sesión</button>
+
+<h3>Transferir</h3>
+<input type="text" id="destino" placeholder="Usuario destino">
+<input type="number" id="monto" placeholder="Monto">
+<button id="btnTransferir">Transferir</button>
+
+<h3>Convertir monedas</h3>
+<div class="convertidor-grid">
+  <input type="number" id="montoConversion" placeholder="Monto a convertir" min="0" step="0.01">
+  <select id="monedaOrigen">
+    <option value="USD">USD</option>
+    <option value="ARS">ARS</option>
+    <option value="EUR">EUR</option>
+    <option value="BRL">BRL</option>
+    <option value="CLP">CLP</option>
+  </select>
+  <select id="monedaDestino">
+    <option value="ARS">ARS</option>
+    <option value="USD">USD</option>
+    <option value="EUR">EUR</option>
+    <option value="BRL">BRL</option>
+    <option value="CLP">CLP</option>
+  </select>
+</div>
+<button id="btnConvertir">Convertir</button>
+<p id="resultadoConversion" class="texto-secundario"></p>
+
+<br><br>
+<button id="btnResumen">Ver resumen de transacciones</button>
+
+<div id="resumen" style="display:none;">
+  <h3>Resumen de transacciones</h3>
+  <ul id="listaTransacciones"></ul>
+</div>
+
+<br><br>
+
+
+
+  </div>
+
+  <script src="app.js"></script>
+
+</body>
+</html>
